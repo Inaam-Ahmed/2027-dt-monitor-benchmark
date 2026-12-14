@@ -1,0 +1,16 @@
+ep0 train 1.674e-02 val 4.698e-03 21s
+ep1 train 2.524e-03 val 2.673e-03 45s
+ep2 train 1.637e-03 val 1.719e-03 71s
+ep3 train 1.257e-03 val 1.331e-03 94s
+ep4 train 1.083e-03 val 1.183e-03 120s
+ep5 train 9.914e-04 val 1.111e-03 141s
+ep6 train 9.350e-04 val 1.011e-03 161s
+ep7 train 8.921e-04 val 9.992e-04 182s
+ep8 train 8.595e-04 val 9.295e-04 205s
+ep9 train 8.308e-04 val 9.296e-04 227s
+ep10 train 8.069e-04 val 8.860e-04 249s
+ep11 train 7.856e-04 val 8.677e-04 271s
+ep12 train 7.644e-04 val 8.185e-04 293s
+ep13 train 7.487e-04 val 8.124e-04 316s
+ep14 train 7.402e-04 val 7.933e-04 340s
+done twin_s0_W60_h32_lr0.003 best ep 15 val 0.0007932846783660352 train_s 340 lat_ms 1.32

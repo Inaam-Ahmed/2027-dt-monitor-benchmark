@@ -1,0 +1,134 @@
+{
+ "twin": [
+  {
+   "kind": "res",
+   "file": "h22/res_twin_s0_W60_h128_lr0.001.npz"
+  },
+  {
+   "kind": "res",
+   "file": "h22/res_twin_s1_W60_h128_lr0.001.npz"
+  },
+  {
+   "kind": "res",
+   "file": "h22/res_twin_s2_W60_h128_lr0.001.npz"
+  }
+ ],
+ "arx": [
+  {
+   "kind": "res",
+   "file": "h22arx/res_arx_s0_W5.npz"
+  }
+ ],
+ "fc": [
+  {
+   "kind": "fc",
+   "file": "h22/res_fc_s0_W60_h128_lr0.001.npz"
+  },
+  {
+   "kind": "fc",
+   "file": "h22/res_fc_s1_W60_h128_lr0.001.npz"
+  },
+  {
+   "kind": "fc",
+   "file": "h22/res_fc_s2_W60_h128_lr0.001.npz"
+  }
+ ],
+ "dual": [
+  {
+   "kind": "dual",
+   "twin": "h22/res_twin_s0_W60_h128_lr0.001.npz",
+   "fc": "h22/res_fc_s0_W60_h128_lr0.001.npz"
+  },
+  {
+   "kind": "dual",
+   "twin": "h22/res_twin_s1_W60_h128_lr0.001.npz",
+   "fc": "h22/res_fc_s1_W60_h128_lr0.001.npz"
+  },
+  {
+   "kind": "dual",
+   "twin": "h22/res_twin_s2_W60_h128_lr0.001.npz",
+   "fc": "h22/res_fc_s2_W60_h128_lr0.001.npz"
+  }
+ ],
+ "pca": [
+  {
+   "kind": "base",
+   "file": "h22base/base_s0.npz",
+   "name": "pca"
+  },
+  {
+   "kind": "base",
+   "file": "h22base/base_s1.npz",
+   "name": "pca"
+  },
+  {
+   "kind": "base",
+   "file": "h22base/base_s2.npz",
+   "name": "pca"
+  },
+  {
+   "kind": "base",
+   "file": "h22base/base_s3.npz",
+   "name": "pca"
+  },
+  {
+   "kind": "base",
+   "file": "h22base/base_s4.npz",
+   "name": "pca"
+  }
+ ],
+ "ae": [
+  {
+   "kind": "base",
+   "file": "h22base/base_s0.npz",
+   "name": "ae"
+  },
+  {
+   "kind": "base",
+   "file": "h22base/base_s1.npz",
+   "name": "ae"
+  },
+  {
+   "kind": "base",
+   "file": "h22base/base_s2.npz",
+   "name": "ae"
+  },
+  {
+   "kind": "base",
+   "file": "h22base/base_s3.npz",
+   "name": "ae"
+  },
+  {
+   "kind": "base",
+   "file": "h22base/base_s4.npz",
+   "name": "ae"
+  }
+ ],
+ "iforest": [
+  {
+   "kind": "base",
+   "file": "h22base/base_s0.npz",
+   "name": "iforest"
+  },
+  {
+   "kind": "base",
+   "file": "h22base/base_s1.npz",
+   "name": "iforest"
+  },
+  {
+   "kind": "base",
+   "file": "h22base/base_s2.npz",
+   "name": "iforest"
+  },
+  {
+   "kind": "base",
+   "file": "h22base/base_s3.npz",
+   "name": "iforest"
+  },
+  {
+   "kind": "base",
+   "file": "h22base/base_s4.npz",
+   "name": "iforest"
+  }
+ ]
+}
