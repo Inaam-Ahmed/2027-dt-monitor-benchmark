@@ -1,0 +1,13 @@
+all files    ours P=0.7010 R=0.7300 F1=0.7152 | ref P=0.7010 R=0.7300 F1=0.7152 | max diff 2.22e-16
+test1        ours P=0.8443 R=0.9308 F1=0.8854 | ref P=0.8443 R=0.9308 F1=0.8854 | max diff 0.00e+00
+test2        ours P=0.6698 R=0.5896 F1=0.6272 | ref P=0.6698 R=0.5896 F1=0.6272 | max diff 2.22e-16
+test3        ours P=0.7386 R=0.7875 F1=0.7623 | ref P=0.7386 R=0.7875 F1=0.7623 | max diff 0.00e+00
+test4        ours P=0.7491 R=0.9039 F1=0.8192 | ref P=0.7491 R=0.9039 F1=0.8192 | max diff 0.00e+00
+test5        ours P=0.6431 R=0.7695 F1=0.7007 | ref P=0.6431 R=0.7695 F1=0.7007 | max diff 1.11e-16
+random0      ours P=0.0151 R=0.1175 F1=0.0267 | ref P=0.0151 R=0.1175 F1=0.0267 | max diff 1.77e-16
+random1      ours P=0.0160 R=0.1112 F1=0.0280 | ref P=0.0160 R=0.1112 F1=0.0280 | max diff 2.98e-16
+random2      ours P=0.0183 R=0.1474 F1=0.0326 | ref P=0.0183 R=0.1474 F1=0.0326 | max diff 2.91e-16
+random3      ours P=0.0239 R=0.1734 F1=0.0420 | ref P=0.0239 R=0.1734 F1=0.0420 | max diff 4.51e-16
+random4      ours P=0.0180 R=0.1414 F1=0.0319 | ref P=0.0180 R=0.1414 F1=0.0319 | max diff 2.78e-16
+MAX ABS DIFFERENCE 4.510281037539698e-16
+af9e7aed35cfd160cbe0d04c8ec4c102502cb677
